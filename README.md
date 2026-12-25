@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="./assets/hulk-vs-heli.svg" alt="Hulk vs Helicóptero - Animación de perfil de ale12GM" width="100%" />
   <h1>Hola, soy ale12GM 👋</h1>
   <p>Desarrollador en constante aprendizaje | Construyendo proyectos y mejorando cada día</p>
 </div>
